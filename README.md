@@ -20,7 +20,7 @@ README.md        this file
 * Keep the host and the files online for as long as the item is on sale.
 * The six pictures whose names start with a number (`01-home`, `01-designer-home-coffee-tea`, `02-designer-templates-gallery`, `03-after`, `01-home-ar`, `05-cart`) are the ones
   that `marketing/listing/codecanyon/make_description.py` puts into the description; the rest are extra pictures you may add yourself.
-* The eleven pictures `g-01-hero` to `g-11-app-features` are the "Google-looking" set (bright, rounded cards, Google Sans; style only, no Google logos) for the feature-showcase description.
+* The twelve pictures `g-01-hero` to `g-12-try-demo` are the "Google-looking" set (bright, rounded cards, Google Sans; style only, no Google logos) for the feature-showcase description.
   They are made by `marketing/images/_src/gen.mjs` + `render.mjs` (pages `g-*`) and copied here by `hosting.mjs`; the master copies are in `marketing/images/codecanyon/desc-google/`.
 
 ## Files
@@ -51,6 +51,7 @@ README.md        this file
 | `desc/g-09-demo.jpg` | 1200x750 | 172,630 | Google-style set: demo content for 22 shop types (6 industry apps) |
 | `desc/g-10-designer-features.jpg` | 1200x900 | 127,879 | Google-style set: designer tools, 12 feature tiles |
 | `desc/g-11-app-features.jpg` | 1200x900 | 121,212 | Google-style set: what customers get in the app, 12 feature tiles |
+| `desc/g-12-try-demo.jpg` | 1200x750 | 114,280 | Google-style set: try the live demo (3 steps, demo login page and designer screenshots) |
 
 Made from the real screenshots of the product (nothing retouched). Sources and how they were made: `marketing/images/README.md`. Full steps for hosting:
 `marketing/listing/codecanyon/IMAGE-HOSTING.md`.
