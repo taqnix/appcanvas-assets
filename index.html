@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppCanvas assets: test page</title>
+<style>
+body{font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;max-width:1100px;margin:24px auto;padding:0 16px;color:#0f1b33}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #d5deee;padding:10px 8px;vertical-align:top;text-align:left}
+code{font-size:13px;word-break:break-all}img{height:auto;max-width:100%;border:1px solid #d5deee;border-radius:6px}
+.ok{color:#0a7a3d}.bad{color:#b3261e;font-weight:600}
+</style></head><body>
+<h1>AppCanvas assets</h1>
+<p>Test page for the images that the CodeCanyon description shows. Every picture below must load. The last column is the final address of each picture
+(the base address is whatever you opened this page from: <code id="base">BASE-URL</code>). Put these addresses, and nothing else, into the Envato description (the script
+<code>make_description.py</code> does it for you). This page is not needed by Envato and can stay or go.</p>
+<p id="status"></p>
+<table>
+<thead><tr><th>Picture</th><th>File</th><th>Size</th><th>Final URL</th></tr></thead>
+<tbody>
+<tr>
+  <td><a href="desc/01-home.jpg"><img src="desc/01-home.jpg" width="240" alt="01-home.jpg"></a></td>
+  <td><code>desc/01-home.jpg</code><br><small>slot app/coffee-tea/01-home.png (Coffee &amp; tea home on an iPhone simulator)</small></td>
+  <td>1200x800<br>91 KB</td>
+  <td><code class="url" data-path="desc/01-home.jpg">BASE-URL/desc/01-home.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/01-designer-home-coffee-tea.jpg"><img src="desc/01-designer-home-coffee-tea.jpg" width="240" alt="01-designer-home-coffee-tea.jpg"></a></td>
+  <td><code>desc/01-designer-home-coffee-tea.jpg</code><br><small>slot designer/01-designer-home-coffee-tea.png (the designer)</small></td>
+  <td>1200x800<br>131 KB</td>
+  <td><code class="url" data-path="desc/01-designer-home-coffee-tea.jpg">BASE-URL/desc/01-designer-home-coffee-tea.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/02-designer-templates-gallery.jpg"><img src="desc/02-designer-templates-gallery.jpg" width="240" alt="02-designer-templates-gallery.jpg"></a></td>
+  <td><code>desc/02-designer-templates-gallery.jpg</code><br><small>slot designer/02-designer-templates-gallery.png (Templates panel)</small></td>
+  <td>1200x800<br>182 KB</td>
+  <td><code class="url" data-path="desc/02-designer-templates-gallery.jpg">BASE-URL/desc/02-designer-templates-gallery.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/03-after.jpg"><img src="desc/03-after.jpg" width="240" alt="03-after.jpg"></a></td>
+  <td><code>desc/03-after.jpg</code><br><small>slot app/live-update/03-after.png (the app after a published change)</small></td>
+  <td>1200x800<br>102 KB</td>
+  <td><code class="url" data-path="desc/03-after.jpg">BASE-URL/desc/03-after.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/01-home-ar.jpg"><img src="desc/01-home-ar.jpg" width="240" alt="01-home-ar.jpg"></a></td>
+  <td><code>desc/01-home-ar.jpg</code><br><small>slot app/modest-fashion/01-home-ar.png (Arabic, right to left)</small></td>
+  <td>1200x800<br>90 KB</td>
+  <td><code class="url" data-path="desc/01-home-ar.jpg">BASE-URL/desc/01-home-ar.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/05-cart.jpg"><img src="desc/05-cart.jpg" width="240" alt="05-cart.jpg"></a></td>
+  <td><code>desc/05-cart.jpg</code><br><small>slot app/coffee-tea/05-cart.png (the cart)</small></td>
+  <td>1200x800<br>83 KB</td>
+  <td><code class="url" data-path="desc/05-cart.jpg">BASE-URL/desc/05-cart.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/24-ready-made-apps.jpg"><img src="desc/24-ready-made-apps.jpg" width="240" alt="24-ready-made-apps.jpg"></a></td>
+  <td><code>desc/24-ready-made-apps.jpg</code><br><small>extra: the 24 app templates as a grid</small></td>
+  <td>1200x675<br>291 KB</td>
+  <td><code class="url" data-path="desc/24-ready-made-apps.jpg">BASE-URL/desc/24-ready-made-apps.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/right-to-left-pair.jpg"><img src="desc/right-to-left-pair.jpg" width="240" alt="right-to-left-pair.jpg"></a></td>
+  <td><code>desc/right-to-left-pair.jpg</code><br><small>extra: English and Arabic pair</small></td>
+  <td>1200x675<br>96 KB</td>
+  <td><code class="url" data-path="desc/right-to-left-pair.jpg">BASE-URL/desc/right-to-left-pair.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/industry-apps-strip.jpg"><img src="desc/industry-apps-strip.jpg" width="240" alt="industry-apps-strip.jpg"></a></td>
+  <td><code>desc/industry-apps-strip.jpg</code><br><small>extra: three industry apps</small></td>
+  <td>1200x675<br>153 KB</td>
+  <td><code class="url" data-path="desc/industry-apps-strip.jpg">BASE-URL/desc/industry-apps-strip.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/three-apps-light-dark-arabic.jpg"><img src="desc/three-apps-light-dark-arabic.jpg" width="240" alt="three-apps-light-dark-arabic.jpg"></a></td>
+  <td><code>desc/three-apps-light-dark-arabic.jpg</code><br><small>extra: three phones (light, dark, Arabic), = Preview3</small></td>
+  <td>1170x780<br>154 KB</td>
+  <td><code class="url" data-path="desc/three-apps-light-dark-arabic.jpg">BASE-URL/desc/three-apps-light-dark-arabic.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/live-update-before-after.jpg"><img src="desc/live-update-before-after.jpg" width="240" alt="live-update-before-after.jpg"></a></td>
+  <td><code>desc/live-update-before-after.jpg</code><br><small>extra: live update before / after, = Preview6</small></td>
+  <td>1170x780<br>129 KB</td>
+  <td><code class="url" data-path="desc/live-update-before-after.jpg">BASE-URL/desc/live-update-before-after.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/demo-content-22-shop-types.jpg"><img src="desc/demo-content-22-shop-types.jpg" width="240" alt="demo-content-22-shop-types.jpg"></a></td>
+  <td><code>desc/demo-content-22-shop-types.jpg</code><br><small>extra: Demo content screen, = Preview13</small></td>
+  <td>1170x780<br>179 KB</td>
+  <td><code class="url" data-path="desc/demo-content-22-shop-types.jpg">BASE-URL/desc/demo-content-22-shop-types.jpg</code></td>
+</tr>
+<tr>
+  <td><a href="desc/product-and-cart-screens.jpg"><img src="desc/product-and-cart-screens.jpg" width="240" alt="product-and-cart-screens.jpg"></a></td>
+  <td><code>desc/product-and-cart-screens.jpg</code><br><small>extra: product pages and cart in the app, = Preview15</small></td>
+  <td>1170x780<br>147 KB</td>
+  <td><code class="url" data-path="desc/product-and-cart-screens.jpg">BASE-URL/desc/product-and-cart-screens.jpg</code></td>
+</tr>
+</tbody></table>
+<script>
+(function () {
+  var base = new URL('./', location.href).href.replace(/\/$/, '');
+  document.getElementById('base').textContent = base;
+  document.querySelectorAll('code.url').forEach(function (c) { c.textContent = base + '/' + c.getAttribute('data-path'); });
+  var imgs = document.querySelectorAll('img'), total = imgs.length, bad = 0, done = 0;
+  function report() {
+    var s = document.getElementById('status');
+    s.className = bad ? 'bad' : 'ok';
+    s.textContent = bad ? bad + ' of ' + total + ' pictures did NOT load. Check the folder names and that the host serves .jpg files.' : 'All ' + total + ' pictures loaded.';
+  }
+  imgs.forEach(function (i) {
+    function fin(ok) { if (!ok) bad++; if (++done === total) report(); }
+    if (i.complete) fin(i.naturalWidth > 0); else { i.onload = function () { fin(true); }; i.onerror = function () { fin(false); }; }
+  });
+})();
+</script>
+</body></html>
