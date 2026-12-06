@@ -20,6 +20,8 @@ README.md        this file
 * Keep the host and the files online for as long as the item is on sale.
 * The six pictures whose names start with a number (`01-home`, `01-designer-home-coffee-tea`, `02-designer-templates-gallery`, `03-after`, `01-home-ar`, `05-cart`) are the ones
   that `marketing/listing/codecanyon/make_description.py` puts into the description; the rest are extra pictures you may add yourself.
+* The eleven pictures `g-01-hero` to `g-11-app-features` are the "Google-looking" set (bright, rounded cards, Google Sans; style only, no Google logos) for the feature-showcase description.
+  They are made by `marketing/images/_src/gen.mjs` + `render.mjs` (pages `g-*`) and copied here by `hosting.mjs`; the master copies are in `marketing/images/codecanyon/desc-google/`.
 
 ## Files
 
@@ -38,6 +40,17 @@ README.md        this file
 | `desc/live-update-before-after.jpg` | 1170x780 | 132,416 | extra: live update before / after, = Preview6 |
 | `desc/demo-content-22-shop-types.jpg` | 1170x780 | 183,041 | extra: Demo content screen, = Preview13 |
 | `desc/product-and-cart-screens.jpg` | 1170x780 | 150,856 | extra: product pages and cart in the app, = Preview15 |
+| `desc/g-01-hero.jpg` | 1200x630 | 105,416 | Google-style set: hero (3 phones, headline "Your WooCommerce store, as a real mobile app") |
+| `desc/g-02-designer.jpg` | 1200x750 | 100,199 | Google-style set: designer in a browser card with 4 chips |
+| `desc/g-03-apps.jpg` | 1200x750 | 238,509 | Google-style set: 24 ready-made apps grid |
+| `desc/g-04-publish.jpg` | 1200x750 | 106,844 | Google-style set: publish once, before / after phones |
+| `desc/g-05-languages.jpg` | 1200x750 | 117,095 | Google-style set: English, Arabic and 40 languages (3 phones) |
+| `desc/g-06-features.jpg` | 1200x1000 | 102,853 | Google-style set: "Everything a store app needs", 12 feature tiles |
+| `desc/g-07-steps.jpg` | 1200x520 | 61,053 | Google-style set: from install to your app in 3 steps |
+| `desc/g-08-download.jpg` | 1200x640 | 81,426 | Google-style set: what you get in the download (4 cards) |
+| `desc/g-09-demo.jpg` | 1200x750 | 172,630 | Google-style set: demo content for 22 shop types (6 industry apps) |
+| `desc/g-10-designer-features.jpg` | 1200x900 | 127,879 | Google-style set: designer tools, 12 feature tiles |
+| `desc/g-11-app-features.jpg` | 1200x900 | 121,212 | Google-style set: what customers get in the app, 12 feature tiles |
 
 Made from the real screenshots of the product (nothing retouched). Sources and how they were made: `marketing/images/README.md`. Full steps for hosting:
 `marketing/listing/codecanyon/IMAGE-HOSTING.md`.
