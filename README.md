@@ -47,7 +47,7 @@ README.md        this file
 | `desc/g-05-languages.jpg` | 1200x750 | 117,095 | Google-style set: English, Arabic and 40 languages (3 phones) |
 | `desc/g-06-features.jpg` | 1200x1000 | 102,853 | Google-style set: "Everything a store app needs", 12 feature tiles |
 | `desc/g-07-steps.jpg` | 1200x520 | 61,053 | Google-style set: from install to your app in 3 steps |
-| `desc/g-08-download.jpg` | 1200x640 | 81,426 | Google-style set: what you get in the download (4 cards) |
+| `desc/g-08-download.jpg` | 1200x640 | 81,250 | Google-style set: what you get in the download (4 cards) |
 | `desc/g-09-demo.jpg` | 1200x750 | 172,630 | Google-style set: demo content for 22 shop types (6 industry apps) |
 | `desc/g-10-designer-features.jpg` | 1200x900 | 127,879 | Google-style set: designer tools, 12 feature tiles |
 | `desc/g-11-app-features.jpg` | 1200x900 | 121,212 | Google-style set: what customers get in the app, 12 feature tiles |
