@@ -36,10 +36,10 @@ README.md        this file
 | `desc/24-ready-made-apps.jpg` | 1200x675 | 297,856 | extra: the 24 app templates as a grid |
 | `desc/right-to-left-pair.jpg` | 1200x675 | 98,454 | extra: English and Arabic pair |
 | `desc/industry-apps-strip.jpg` | 1200x675 | 157,079 | extra: three industry apps |
-| `desc/three-apps-light-dark-arabic.jpg` | 1170x780 | 157,230 | extra: three phones (light, dark, Arabic), = Preview3 |
-| `desc/live-update-before-after.jpg` | 1170x780 | 132,416 | extra: live update before / after, = Preview6 |
+| `desc/three-apps-light-dark-arabic.jpg` | 1170x780 | 158,086 | extra: three phones (light, dark, Arabic), = Preview3 |
+| `desc/live-update-before-after.jpg` | 1170x780 | 131,627 | extra: live update before / after, = Preview6 |
 | `desc/demo-content-22-shop-types.jpg` | 1170x780 | 183,041 | extra: Demo content screen, = Preview13 |
-| `desc/product-and-cart-screens.jpg` | 1170x780 | 150,856 | extra: product pages and cart in the app, = Preview15 |
+| `desc/product-and-cart-screens.jpg` | 1170x780 | 155,798 | extra: product pages and cart in the app, = Preview15 |
 | `desc/g-01-hero.jpg` | 1200x630 | 105,416 | Google-style set: hero (3 phones, headline "Your WooCommerce store, as a real mobile app") |
 | `desc/g-02-designer.jpg` | 1200x750 | 100,199 | Google-style set: designer in a browser card with 4 chips |
 | `desc/g-03-apps.jpg` | 1200x750 | 238,509 | Google-style set: 24 ready-made apps grid |
@@ -52,6 +52,7 @@ README.md        this file
 | `desc/g-10-designer-features.jpg` | 1200x900 | 127,879 | Google-style set: designer tools, 12 feature tiles |
 | `desc/g-11-app-features.jpg` | 1200x900 | 121,212 | Google-style set: what customers get in the app, 12 feature tiles |
 | `desc/g-12-try-demo.jpg` | 1200x750 | 114,280 | Google-style set: try the live demo (3 steps, demo login page and designer screenshots) |
+| `desc/g-13-app-screens.jpg` | 1200x1056 | 290,313 | Google-style set: ten real app screens (the Flutter screenshot set) in two rows |
 
 Made from the real screenshots of the product (nothing retouched). Sources and how they were made: `marketing/images/README.md`. Full steps for hosting:
 `marketing/listing/codecanyon/IMAGE-HOSTING.md`.
